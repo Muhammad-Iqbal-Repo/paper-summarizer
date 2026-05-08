@@ -1,0 +1,100 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env/
+.env.bak/
+.env_backup/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Keep Streamlit config if you use theme/settings
+# Do NOT ignore .streamlit/config.toml
+# .streamlit/config.toml is safe to commit if it contains no secrets
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# App generated outputs / caches
+outputs/
+migrations/
+output/
+cache/
+tmp/
+temp/
+logs/
+data/
+essential/
+scripts/
+*.log
+
+# Uploaded or processed files
+uploads/
+uploaded_files/
+downloads/
+*.pdf
+*.docx
+*.xlsx
+*.csv
+*.parquet
+
+# Large ML/vector artifacts
+*.faiss
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Alembic / migration caches
+alembic/__pycache__/
+migrations/__pycache__/
+migrations/versions/__pycache__/
+
+# specific files
+*.yml
+migrate_to_supabase.py
+alembic.ini

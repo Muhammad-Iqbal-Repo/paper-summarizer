@@ -1,0 +1,23 @@
+# Core UI
+streamlit>=1.39.0,<2.0.0
+
+# LLM / OpenRouter / OpenAI-compatible clients
+openai>=1.55.0,<2.0.0
+
+# Data validation and parsing
+pydantic>=2.8.0,<3.0.0
+PyMuPDF>=1.24.0,<2.0.0
+orjson>=3.10.0,<4.0.0
+tenacity>=8.5.0,<10.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Data processing
+pandas>=2.2.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+
+# Database / Supabase / pgvector
+SQLAlchemy>=2.0.30,<3.0.0
+alembic>=1.13.2,<2.0.0
+psycopg[binary]>=3.2.1,<4.0.0
+psycopg2-binary>=2.9.9,<3.0.0
+pgvector>=0.2.5,<1.0.0
